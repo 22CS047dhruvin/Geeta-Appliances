@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><style>
+.st,.bub,.rg,.sp,.pl,.pu,.sw,.bob,.fl,.wob,.tilt,.jig{transform-box:fill-box;transform-origin:center}
+.fl{transform-origin:50% 100%;animation:flick .5s ease-in-out infinite alternate}
+.jig{transform-origin:50% 100%;animation:jig .18s linear infinite alternate}
+.wob{transform-origin:50% 100%;animation:wob .6s ease-in-out infinite alternate}
+.tilt{transform-origin:50% 60%;animation:tilt 1.4s ease-in-out infinite}
+.st{fill:#8392a6;opacity:0;animation:rise 2.6s ease-out infinite}
+.bub{fill:none;stroke:#fff;stroke-width:3;opacity:0;animation:bub 1.6s ease-in infinite}
+.bob{animation:bob 1.4s ease-in-out infinite}
+.rg{fill:none;stroke:#fff;stroke-width:3;opacity:0;animation:ring 2.2s ease-out infinite}
+.sp{fill:#ffb23c;opacity:0;animation:spark 1s ease-out infinite}
+.sw{animation:sweep 2.8s ease-in-out infinite}
+.pl{animation:pop 1.2s ease-in-out infinite alternate}
+.pu{animation:pulse 1s ease-in-out infinite alternate}
+@keyframes rise{0%{opacity:0;transform:translateY(0) scale(.5)}20%{opacity:.7}100%{opacity:0;transform:translateY(-95px) scale(2)}}
+@keyframes bub{0%{opacity:0;transform:translateY(0) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translateY(-70px) scale(1.2)}}
+@keyframes flick{from{transform:scaleY(.65)}to{transform:scaleY(1.2)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes jig{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes ring{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.3)}}
+@keyframes spark{0%{opacity:1;transform:translate(0,0)}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+@keyframes sweep{0%{transform:translateX(0);opacity:0}30%{opacity:.7}100%{transform:translateX(190px);opacity:0}}
+@keyframes pop{to{transform:translateY(-14px)}}
+@keyframes pulse{to{transform:scale(1.4)}}
+@keyframes wob{from{transform:scale(1,.98)}to{transform:scale(1.03,1)}}
+@keyframes tilt{0%,100%{transform:rotate(0)}40%{transform:rotate(-8deg) translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#6d7886"/><stop offset=".22" stop-color="#eef2f6"/><stop offset=".5" stop-color="#b4bfcb"/><stop offset=".78" stop-color="#f6f9fb"/><stop offset="1" stop-color="#76818f"/></linearGradient>
+<linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#23232b"/><stop offset=".5" stop-color="#5a5a66"/><stop offset="1" stop-color="#23232b"/></linearGradient>
+<linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3d1f"/><stop offset=".6" stop-color="#ff8a00"/><stop offset="1" stop-color="#ffd24a"/></linearGradient>
+<radialGradient id="b" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c3ccd7"/></radialGradient></defs>
+<rect width="400" height="400" fill="url(#b)"/><ellipse cx="200" cy="322" rx="135" ry="15" fill="#0003"/>
+<rect x="62" y="224" width="52" height="18" rx="9" fill="url(#d)"/><rect x="286" y="224" width="52" height="18" rx="9" fill="url(#d)"/>
+<path d="M105 205H295V290Q295 313 272 313H128Q105 313 105 290Z" fill="url(#s)"/><rect x="132" y="218" width="12" height="76" rx="6" fill="#fff" opacity=".55"/>
+<path d="M98 204Q98 166 200 158Q302 166 302 204Z" fill="url(#s)"/><rect x="95" y="199" width="210" height="12" rx="6" fill="url(#s)" stroke="#7d8896"/>
+<rect x="150" y="138" width="100" height="16" rx="8" fill="url(#d)"/><rect x="158" y="148" width="10" height="16" fill="url(#d)"/><rect x="232" y="148" width="10" height="16" fill="url(#d)"/>
+<circle cx="258" cy="180" r="9" fill="#2b2b33"/><circle cx="258" cy="180" r="4" fill="#c39b52"/>
+<g class="jig"><rect x="191" y="112" width="18" height="30" rx="4" fill="#2b2b33"/><rect x="186" y="106" width="28" height="10" rx="5" fill="url(#s)"/></g><circle class="st" cx="194" cy="98" r="13" style="animation-delay:0.00s"/><circle class="st" cx="206" cy="98" r="13" style="animation-delay:0.52s"/><circle class="st" cx="194" cy="98" r="13" style="animation-delay:1.04s"/><circle class="st" cx="206" cy="98" r="13" style="animation-delay:1.56s"/><circle class="st" cx="194" cy="98" r="13" style="animation-delay:2.08s"/></svg>
